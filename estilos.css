@@ -237,3 +237,18 @@ html.moviendo::-webkit-scrollbar-thumb { background: rgba(20,17,15,.35); }
 body.bloqueado { overflow: hidden; }
 /* Corrección: animación al cambiar de sabor (antes faltaba esta clase) */
 .sabor-desc.fade { animation: aparecer .3s ease backwards; }
+
+#abrir-tarjeta { color: var(--oscuro); background: var(--dorado); border: 0; border-radius: 20px; padding: 8px 14px; font: inherit; font-weight: 600; cursor: pointer; }
+#mi-tarjeta { background: var(--fondo); color: var(--oscuro); font-family: Inter, sans-serif; }
+#mi-tarjeta header { background: var(--oscuro); color: white; padding: 21px 24px; }
+#mi-tarjeta header small { color: #d4b987; letter-spacing: .12em; }
+#mi-tarjeta h2 { margin: 5px 0 0; color: inherit; }
+#mi-tarjeta section { padding: 18px 24px 24px; }
+#mi-tarjeta section p { margin: 6px 0 14px; }
+#sellos-tarjeta { display: grid; grid-template-columns: repeat(5,1fr); gap: 10px; list-style: none; padding: 0; }
+#sellos-tarjeta li { display: grid; place-items: center; aspect-ratio: 1; border-radius: 50%; border: 1px dashed #ab9878; color: #675637; }
+#sellos-tarjeta .lleno { color: #221d15; background: var(--dorado); border-style: solid; }
+#sellos-tarjeta .siguiente { border: 2px solid var(--dorado); }
+#premio-tarjeta { border: 1px solid var(--dorado); border-radius: 12px; padding: 14px; background: white; margin-bottom: 16px; }
+#codigo-tarjeta { font: bold 1.5em monospace; }
+#mi-tarjeta button { width: 100%; margin-top: 6px; padding: 12px; border-radius: 9px; background: var(--oscuro); color: white; cursor: pointer; }

@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
+<meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Crisanta licores y vapers</title>
 <link rel="icon" type="image/png" href="imgfavicon.png.png">
@@ -34,6 +35,7 @@
 <div class="top">
   <div class="bar">
     <div class="brand"><div class="logo"><img src="imgfavicon.png.png" alt="Crisanta" style="width:100%;height:100%;object-fit:cover;border-radius:12px;"></div><div><small>LICORES Y VAPERS</small><b>Crisanta</b></div></div>
+    <button type="button" id="abrir-tarjeta" hidden>Mi tarjeta</button>
     <div class="search">🔍<input id="q" placeholder="Buscar producto o sabor…"></div>
   </div>
   <div class="pills" id="pills"></div>
@@ -120,6 +122,15 @@
 
 <!-- Primero los productos, después la lógica (el orden importa) -->
 <script src="catalogo.js"></script>
+<dialog id="mi-tarjeta" aria-labelledby="titulo-tarjeta">
+  <header><small>CRISANTA</small><h2 id="titulo-tarjeta">Mi tarjeta</h2></header>
+  <section><p id="tarjeta-estado" role="status"></p><ol id="sellos-tarjeta" aria-label="Sellos acumulados"></ol>
+    <p id="ultima-tarjeta"></p><div id="premio-tarjeta" hidden><strong>Tu premio está listo</strong>
+    <p>Muestra este código en caja para elegir tu premio. Se usa una sola vez.</p><strong id="codigo-tarjeta"></strong></div>
+    <button id="reintentar-tarjeta" hidden>Volver a consultar</button>
+    <button id="volver-catalogo">Ver catálogo</button></section>
+</dialog>
 <script src="app.js"></script>
+<script src="tarjeta.js"></script>
 </body>
 </html>
