@@ -442,7 +442,9 @@ const catalogo = [
  *No incluye la batería*`,
       sabores: [
         "Único"
-      ], garantia: true },
+      ],
+     etiqueta: "Agotado",
+     garantia: true },
 
     { nombre: "CÁPSULA COOKIES - IMPORTADA", categoria: "Destilados", precio: 65000,
       imagenes: ["vaposimg/cookies1.jpg"], descripcion: `• Contenido: 1 ml
