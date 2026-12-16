@@ -105,7 +105,9 @@ const catalogo = [
 • Cepa: Sativa, Índica o Híbrida (según disponibilidad)
  *No incluye la batería*`,
       etiqueta: "Más vendido", 
-      sabores: [], garantia: true },
+      sabores: [],
+     etiqueta: "Agotado",
+     garantia: true },
 
     { nombre: "DEATH ROW - 5 MIL PUFF", categoria: "Vapers", precio: 20000,
       imagenes: ["vaposimg/deathrow1.jpg"], descripcion: `• Duración: 5.000 puffs (10.5 ml) | 5% nicotina
@@ -443,7 +445,6 @@ const catalogo = [
       sabores: [
         "Único"
       ],
-     etiqueta: "Agotado",
      garantia: true },
 
     { nombre: "CÁPSULA COOKIES - IMPORTADA", categoria: "Destilados", precio: 65000,
