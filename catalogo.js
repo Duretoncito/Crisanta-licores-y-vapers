@@ -108,7 +108,7 @@ const catalogo = [
       sabores: [],
      garantia: true },
 
-      { nombre: "CÁPSULA - NACIONAL", categoria: "Destilados", precio: 35000,
+      { nombre: "CÁPSULA MADERA - NACIONAL", categoria: "Destilados", precio: 45000,
       imagenes: ["vaposimg/capsulamadera1.jpeg"], descripcion: `• Contenido: 1 ml
 • Cepa: Sativa, Índica o Híbrida (según disponibilidad)
  *No incluye la batería*`,
