@@ -2,6 +2,16 @@
 const WHATSAPP = "573244847215";
 // ✏️ Mensaje del botón flotante
 const MENSAJE_GENERAL = "Hola, me interesa realizar un pedido";
+// ✏️ Punto físico. Si "direccion" queda vacía, no se muestra en la página.
+const PUNTO = {
+  direccion: "Cl. 14 #17-06, Arauca",
+  horario: [  // una línea por cada renglón
+    "Lun a sáb: 9:00 a.m. – 11:00 p.m.",
+    "Domingos: 10:00 a.m. – 9:00 p.m.",
+  ],
+  coordenadas: "7.080651,-70.7549701",
+  aviso: "¡Abrimos!",  // etiqueta sobre el botón; déjalo "" para quitarla junto con el brillo
+};
 // ✏️ Monto mínimo para domicilio gratis
 const DOMICILIO_GRATIS = 70000;
 // ✏️ Mensaje de la franja que lleva a Promociones

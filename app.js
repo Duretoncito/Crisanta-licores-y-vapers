@@ -432,6 +432,42 @@ $("lista-items").onclick = e => {
 $("btn-lista").onclick = () => { pintarLista(); $("lista-dlg").showModal(); };
 $("lista-x").onclick = () => cerrar($("lista-dlg"));
 $("lista-vaciar").onclick = () => { lista = []; guardar(); pintarLista(); };
+// ----- Punto físico -----
+const mapaPunto = () => `https://www.google.com/maps?q=${encodeURIComponent(PUNTO.coordenadas || PUNTO.direccion)}&z=17&output=embed`;
+$("pie-wa").href = waLink(MENSAJE_GENERAL);
+$("pie-anio").textContent = new Date().getFullYear();
+if (PUNTO.direccion) {
+  const ruta = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(PUNTO.coordenadas || PUNTO.direccion)}`;
+  document.querySelectorAll('[data-punto="direccion"]').forEach(e => e.textContent = PUNTO.direccion);
+  document.querySelectorAll('[data-punto="horario"]').forEach(e => e.textContent = (PUNTO.horario || []).join("\n"));
+  document.querySelectorAll(".punto-ruta").forEach(a => a.href = ruta);
+  $("punto").hidden = false;
+  document.querySelectorAll("[data-solo-punto]").forEach(e => e.hidden = false);
+  $("pie-mapa").src = mapaPunto();
+  if (PUNTO.aviso) {
+    $("punto-aviso").textContent = PUNTO.aviso;
+    $("punto-aviso").hidden = false;
+    // La etiqueta brilla hasta que la persona toca el botón por primera vez
+    let visto = false;
+    try { visto = !!localStorage.getItem("crisanta-punto-visto"); } catch (e) {}
+    $("punto-btn").classList.toggle("brillando", !visto);
+  }
+}
+const abrirPunto = abierta => {
+  $("punto-burbuja").hidden = !abierta;
+  // El mapa solo se carga cuando alguien abre la burbuja
+  if (abierta && !$("punto-mapa").src) {
+    $("punto-mapa").src = mapaPunto();
+  }
+  $("punto-btn").setAttribute("aria-expanded", abierta);
+};
+$("punto-btn").onclick = () => {
+  abrirPunto($("punto-burbuja").hidden);
+  $("punto-btn").classList.remove("brillando");
+  try { localStorage.setItem("crisanta-punto-visto", "1"); } catch (e) {}
+};
+document.addEventListener("click", e => { if (!$("punto").contains(e.target)) abrirPunto(false); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") abrirPunto(false); });
 // ----- Franja de avisos (va alternando los mensajes) -----
 const mensajesAviso = [`🛵 Domicilio gratis en compras de ${fmt(DOMICILIO_GRATIS)} o más`];
 if (hayPromos) mensajesAviso.push(MENSAJE_PROMOS);
