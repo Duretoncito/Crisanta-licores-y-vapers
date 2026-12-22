@@ -43,7 +43,10 @@
         <b>Punto físico</b>
         <span data-punto="direccion"></span>
         <span data-punto="horario"></span>
-        <iframe class="punto-mapa" id="punto-mapa" title="Mapa del punto físico" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <div class="mapa">
+          <iframe class="punto-mapa" id="punto-mapa" title="Mapa del punto físico" referrerpolicy="strict-origin-when-cross-origin" tabindex="-1"></iframe>
+          <a class="punto-ficha" target="_blank" rel="noopener" aria-label="Ver Crisanta en Google Maps"></a>
+        </div>
         <a class="punto-ruta" target="_blank" rel="noopener">Cómo llegar</a>
       </div>
     </div>
@@ -86,7 +89,10 @@
       <p data-punto="horario"></p>
     </div>
     <div class="pie-ubicacion" data-solo-punto hidden>
-      <iframe id="pie-mapa" title="Mapa del punto físico" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <div class="mapa">
+        <iframe id="pie-mapa" title="Mapa del punto físico" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" tabindex="-1"></iframe>
+        <a class="punto-ficha" target="_blank" rel="noopener" aria-label="Ver Crisanta en Google Maps"></a>
+      </div>
       <a class="punto-ruta" target="_blank" rel="noopener">Cómo llegar →</a>
     </div>
   </div>

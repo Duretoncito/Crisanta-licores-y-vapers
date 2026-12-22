@@ -433,11 +433,14 @@ $("btn-lista").onclick = () => { pintarLista(); $("lista-dlg").showModal(); };
 $("lista-x").onclick = () => cerrar($("lista-dlg"));
 $("lista-vaciar").onclick = () => { lista = []; guardar(); pintarLista(); };
 // ----- Punto físico -----
-const mapaPunto = () => `https://www.google.com/maps?q=${encodeURIComponent(PUNTO.coordenadas || PUNTO.direccion)}&z=16&output=embed`;
+const mapaPunto = () => `https://www.google.com/maps?q=${encodeURIComponent(`${PUNTO.nombre}, ${PUNTO.direccion}`)}&z=16&output=embed`;
 $("pie-wa").href = waLink(MENSAJE_GENERAL);
 $("pie-anio").textContent = new Date().getFullYear();
 if (PUNTO.direccion) {
-  const ruta = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(PUNTO.coordenadas || PUNTO.direccion)}`;
+  const lugar = encodeURIComponent(`${PUNTO.nombre}, ${PUNTO.direccion}`);
+  const ruta = `https://www.google.com/maps/dir/?api=1&destination=${lugar}&destination_place_id=${PUNTO.idGoogle}`;
+  const ficha = `https://www.google.com/maps/search/?api=1&query=${lugar}&query_place_id=${PUNTO.idGoogle}`;
+  document.querySelectorAll(".punto-ficha").forEach(a => a.href = ficha);
   document.querySelectorAll('[data-punto="direccion"]').forEach(e => e.textContent = PUNTO.direccion);
   document.querySelectorAll('[data-punto="horario"]').forEach(e => e.textContent = (PUNTO.horario || []).join("\n"));
   document.querySelectorAll(".punto-ruta").forEach(a => a.href = ruta);

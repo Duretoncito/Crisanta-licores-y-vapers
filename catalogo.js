@@ -9,7 +9,9 @@ const PUNTO = {
     "Lun a sáb: 9:00 a.m. – 11:00 p.m.",
     "Domingos: 10:00 a.m. – 9:00 p.m.",
   ],
-  coordenadas: "7.080651,-70.7549701",
+  // Ficha del negocio en Google Maps (nombre tal como sale allá y su identificador)
+  nombre: "Crisanta Vapes",
+  idGoogle: "ChIJX9-Ip_Trb44RticL90SjTqo",
   aviso: "¡Abrimos!",  // etiqueta sobre el botón; déjalo "" para quitarla junto con el brillo
 };
 // ✏️ Monto mínimo para domicilio gratis
