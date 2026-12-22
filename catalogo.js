@@ -108,6 +108,15 @@ const catalogo = [
       sabores: [],
      garantia: true },
 
+      { nombre: "CÁPSULA - NACIONAL", categoria: "Destilados", precio: 35000,
+      imagenes: ["vaposimg/capsulamadera1.jpeg"], descripcion: `• Contenido: 1 ml
+• Cepa: Sativa, Índica o Híbrida (según disponibilidad)
+ *No incluye la batería*`,
+      llego: "2026-12-21",
+      sabores: [],
+     garantia: true },
+
+
     { nombre: "DEATH ROW - 5 MIL PUFF", categoria: "Vapers", precio: 20000,
       imagenes: ["vaposimg/deathrow1.jpg"], descripcion: `• Duración: 5.000 puffs (10.5 ml) | 5% nicotina
 • Funciones: Cuerpo de color metálico brillante, ligero y con boquilla ergonómica
