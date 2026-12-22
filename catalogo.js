@@ -585,7 +585,7 @@ const catalogo = [
       etiqueta: "Promoción", tituloOpciones: "Elige las cápsulas",
       presentaciones: [ { nombre: "Nacional", precio: 60000, precioAntes: 70000 },
                         { nombre: "Madera", precio: 70000, precioAntes: 80000 } ],
-      imagenes: ["vaposimg/prueba3.png", "vaposimg/maderauni2.png"], descripcion: `Este combo incluye:
+      imagenes: ["vaposimg/prueba3.png", "vaposimg/madera2.png"], descripcion: `Este combo incluye:
 • 2 cápsulas nacionales o 2 cápsulas madera, según la opción
 *No incluye la batería*`,
       sabores: [], garantia: true },
