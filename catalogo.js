@@ -106,7 +106,6 @@ const catalogo = [
  *No incluye la batería*`,
       etiqueta: "Más vendido", 
       sabores: [],
-     etiqueta: "Agotado",
      garantia: true },
 
     { nombre: "DEATH ROW - 5 MIL PUFF", categoria: "Vapers", precio: 20000,
@@ -438,7 +437,7 @@ const catalogo = [
       garantia: true },
 
     // ===== DESTILADOS (CÁPSULAS) =====
-    { nombre: "CÁPSULA TORNASOL - NACIONAL", categoria: "Destilados", precio: 40000,
+    { nombre: "CÁPSULA TORNASOL - NACIONAL", categoria: "Destilados", precio: 40000, etiqueta: "Agotado",
       imagenes: ["vaposimg/tornasol1.jpg"], descripcion: `• Contenido: 1 ml
 • Cepa: Sativa, Índica o Híbrida (según disponibilidad)
  *No incluye la batería*`,
@@ -563,10 +562,9 @@ const catalogo = [
     // ===== COMBOS (solo salen en Promociones y al buscar) =====
     { nombre: "2 CÁPSULAS", categoria: "Destilados", combo: true, activa: true,
       etiqueta: "Promoción", tituloOpciones: "Elige las cápsulas",
-      presentaciones: [ { nombre: "Nacional", precio: 60000, precioAntes: 70000 },
-                        { nombre: "Tornasol", precio: 70000, precioAntes: 80000 } ],
-      imagenes: ["vaposimg/prueba3.png", "vaposimg/tornasoluni2.png"], descripcion: `Este combo incluye:
-• 2 cápsulas nacionales o 2 cápsulas tornasol respectivamente
+      presentaciones: [ { nombre: "Nacional", precio: 60000, precioAntes: 70000 } ],
+      imagenes: ["vaposimg/prueba3.png"], descripcion: `Este combo incluye:
+• 2 cápsulas nacionales
 *No incluye la batería*`,
       sabores: [], garantia: true },
 
