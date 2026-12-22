@@ -433,7 +433,7 @@ $("btn-lista").onclick = () => { pintarLista(); $("lista-dlg").showModal(); };
 $("lista-x").onclick = () => cerrar($("lista-dlg"));
 $("lista-vaciar").onclick = () => { lista = []; guardar(); pintarLista(); };
 // ----- Punto físico -----
-const mapaPunto = () => `https://www.google.com/maps?q=${encodeURIComponent(PUNTO.coordenadas || PUNTO.direccion)}&z=17&output=embed`;
+const mapaPunto = () => `https://www.google.com/maps?q=${encodeURIComponent(PUNTO.coordenadas || PUNTO.direccion)}&z=16&output=embed`;
 $("pie-wa").href = waLink(MENSAJE_GENERAL);
 $("pie-anio").textContent = new Date().getFullYear();
 if (PUNTO.direccion) {
