@@ -120,7 +120,7 @@ const catalogo = [
       sabores: [],
      garantia: true },
 
-      { nombre: "CÁPSULA MADERA - NACIONAL", categoria: "Destilados", precio: 45000,
+      { nombre: "CÁPSULA MADERA - NACIONAL", categoria: "Destilados", precio: 40000,
       imagenes: ["vaposimg/capsulamadera1.jpeg"], descripcion: `• Contenido: 1 ml
 • Cepa: Sativa, Índica o Híbrida (según disponibilidad)
  *No incluye la batería*`,
@@ -309,7 +309,7 @@ const catalogo = [
         "Melocotón",
         "Bayas"
       ], 
-     etiqueta: "Exclusivo",
+     etiqueta: "Agotado",
       garantia: true },
 
     { nombre: "AIRFUZE - 30 MIL PUFF", categoria: "Vapers", precio: 50000,
@@ -583,9 +583,10 @@ const catalogo = [
     // ===== COMBOS (solo salen en Promociones y al buscar) =====
     { nombre: "2 CÁPSULAS", categoria: "Destilados", combo: true, activa: true,
       etiqueta: "Promoción", tituloOpciones: "Elige las cápsulas",
-      presentaciones: [ { nombre: "Nacional", precio: 60000, precioAntes: 70000 } ],
-      imagenes: ["vaposimg/prueba3.png"], descripcion: `Este combo incluye:
-• 2 cápsulas nacionales
+      presentaciones: [ { nombre: "Nacional", precio: 60000, precioAntes: 70000 },
+                        { nombre: "Madera", precio: 70000, precioAntes: 80000 } ],
+      imagenes: ["vaposimg/prueba3.png", "vaposimg/maderauni2.png"], descripcion: `Este combo incluye:
+• 2 cápsulas nacionales o 2 cápsulas madera, según la opción
 *No incluye la batería*`,
       sabores: [], garantia: true },
 
