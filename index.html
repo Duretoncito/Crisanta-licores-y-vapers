@@ -162,8 +162,16 @@
 <dialog id="mi-tarjeta" aria-labelledby="titulo-tarjeta">
   <header><small>CRISANTA</small><h2 id="titulo-tarjeta">Mi tarjeta</h2></header>
   <section><p id="tarjeta-estado" role="status"></p><ol id="sellos-tarjeta" aria-label="Sellos acumulados"></ol>
-    <p id="ultima-tarjeta"></p><div id="premio-tarjeta" hidden><strong>Tu premio está listo</strong>
-    <p>Muestra este código en caja para elegir tu premio. Se usa una sola vez.</p><strong id="codigo-tarjeta"></strong></div>
+    <p id="falta-tarjeta"></p>
+    <p id="ultima-tarjeta"></p>
+    <div id="premio-tarjeta" hidden><strong>Tu premio está listo</strong>
+      <p>Muestra este código en caja para elegir tu premio. Se usa una sola vez.</p><strong id="codigo-tarjeta"></strong></div>
+    <div id="info-tarjeta" hidden>
+      <h3>Cómo funciona</h3>
+      <ul><li id="regla-tarjeta"></li><li>Lo que sobre de una compra se guarda para el siguiente sello.</li><li id="meta-tarjeta"></li></ul>
+      <h3>Premios a elegir</h3>
+      <ul id="premios-tarjeta"></ul>
+    </div>
     <button id="reintentar-tarjeta" hidden>Volver a consultar</button>
     <button id="volver-catalogo">Ver catálogo</button></section>
 </dialog>
