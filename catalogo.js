@@ -467,7 +467,7 @@ const catalogo = [
       ],
      garantia: true },
 
-    { nombre: "CÁPSULA COOKIES - IMPORTADA", categoria: "Destilados", precio: 65000,
+    { nombre: "CÁPSULA COOKIES - IMPORTADA", categoria: "Destilados", precio: 60000,
       imagenes: ["vaposimg/cookies1.jpg"], descripcion: `• Contenido: 1 ml
 • Cepa: Sativa, Índica o Híbrida (según disponibilidad)
  *No incluye la batería*`,
@@ -475,7 +475,7 @@ const catalogo = [
         "Único"
       ], garantia: true },
 
-    { nombre: "CÁPSULA JEETER JUICE - IMPORTADA", categoria: "Destilados", precio: 80000,
+    { nombre: "CÁPSULA JEETER JUICE - IMPORTADA", categoria: "Destilados", precio: 70000,
       imagenes: ["vaposimg/jeeterjuice1.jpg"], descripcion: `• Contenido: 1 ml
 • Cepa: Sativa, Índica o Híbrida (según disponibilidad)
  *No incluye la batería*`,
@@ -484,7 +484,7 @@ const catalogo = [
         "Horchata"
       ], garantia: true },
 
-    { nombre: "CÁPSULA RUNZ - IMPORTADA", categoria: "Destilados", precio: 80000,
+    { nombre: "CÁPSULA RUNZ - IMPORTADA", categoria: "Destilados", precio: 70000,
       imagenes: ["vaposimg/runz1.jpg"], descripcion: `• Contenido: 1 ml
 • Cepa: Sativa o Híbrida (según disponibilidad)
  *No incluye la batería*`,
@@ -502,7 +502,7 @@ const catalogo = [
      etiqueta: "Agotado",
      garantia: true },
 
-    { nombre: "CÁPSULA BIG CHIEF - IMPORTADA", categoria: "Destilados", precio: 75000,
+    { nombre: "CÁPSULA BIG CHIEF - IMPORTADA", categoria: "Destilados", precio: 65000,
       imagenes: ["vaposimg/bigchief1.jpg"], descripcion: `• Contenido: 1 ml
 • Cepa: Híbrida
  *No incluye la batería*`,
@@ -520,7 +520,7 @@ const catalogo = [
      etiqueta: "Agotado",
      garantia: true },
     
-    { nombre: "CÁPSULA MAD LABS - IMPORTADA", categoria: "Destilados", precio: 70000,
+    { nombre: "CÁPSULA MAD LABS - IMPORTADA", categoria: "Destilados", precio: 65000,
       imagenes: ["vaposimg/madlabs1.jpg"], descripcion: `• Contenido: 1 ml
 • Cepa: Sativa, Índica o Híbrida (según disponibilidad)
  *No incluye la batería*`,
@@ -530,7 +530,7 @@ const catalogo = [
         "Cereal"
       ], garantia: true },
 
-    { nombre: "CÁPSULA LEMONADE - IMPORTADA", categoria: "Destilados", precio: 65000,
+    { nombre: "CÁPSULA LEMONADE - IMPORTADA", categoria: "Destilados", precio: 60000,
       imagenes: ["vaposimg/lemonade1.jpg"], descripcion: `• Contenido: 1 ml
 • Cepa: Sativa, Índica o Híbrida (según disponibilidad)
  *No incluye la batería*`,
@@ -538,7 +538,7 @@ const catalogo = [
         "Único"
       ], garantia: true },
 
-    { nombre: "CÁPSULA ALIEN LABS - IMPORTADA", categoria: "Destilados", precio: 80000,
+    { nombre: "CÁPSULA ALIEN LABS - IMPORTADA", categoria: "Destilados", precio: 70000,
       imagenes: ["vaposimg/alienlabs1.jpg"], descripcion: `• Contenido: 1 ml
 • Cepa: Sativa, Índica o Híbrida (según disponibilidad)
  *No incluye la batería*`,
