@@ -468,6 +468,7 @@ const catalogo = [
      garantia: true },
 
     { nombre: "CÁPSULA COOKIES - IMPORTADA", categoria: "Destilados", precio: 60000,
+      etiqueta: "Agotado",
       imagenes: ["vaposimg/cookies1.jpg"], descripcion: `• Contenido: 1 ml
 • Cepa: Sativa, Índica o Híbrida (según disponibilidad)
  *No incluye la batería*`,
@@ -476,6 +477,7 @@ const catalogo = [
       ], garantia: true },
 
     { nombre: "CÁPSULA JEETER JUICE - IMPORTADA", categoria: "Destilados", precio: 70000,
+      etiqueta: "Agotado",
       imagenes: ["vaposimg/jeeterjuice1.jpg"], descripcion: `• Contenido: 1 ml
 • Cepa: Sativa, Índica o Híbrida (según disponibilidad)
  *No incluye la batería*`,
@@ -539,6 +541,7 @@ const catalogo = [
       ], garantia: true },
 
     { nombre: "CÁPSULA ALIEN LABS - IMPORTADA", categoria: "Destilados", precio: 70000,
+      etiqueta: "Agotado",
       imagenes: ["vaposimg/alienlabs1.jpg"], descripcion: `• Contenido: 1 ml
 • Cepa: Sativa, Índica o Híbrida (según disponibilidad)
  *No incluye la batería*`,
@@ -557,6 +560,7 @@ const catalogo = [
      garantia: true },
 
       { nombre: "BATERIA BACKWOODS", categoria: "Baterías", precio: 40000,
+      etiqueta: "Agotado",
       imagenes: ["vaposimg/backwooods1.jpg"], descripcion: `• Compatibilidad: Rosca 510 universal (para cualquier cápsula)
 • Funciones: 3 niveles de voltaje ajustables + modo precalentamiento
 • Batería: 1100 mAh de larga duración (incluye cargador USB)
@@ -565,6 +569,7 @@ const catalogo = [
       sabores: [], garantia: true },
 
       { nombre: "BATERÍA ILUMINATI", categoria: "Baterías", precio: 40000,
+      etiqueta: "Agotado",
       imagenes: ["vaposimg/iluminati1.jpg"], descripcion: `• Compatibilidad: Rosca 510 universal (para cualquier cápsula)
 • Funciones: 3 niveles de voltaje ajustables + modo precalentamiento
 • Batería: 1100 mAh de larga duración (incluye cargador USB)
