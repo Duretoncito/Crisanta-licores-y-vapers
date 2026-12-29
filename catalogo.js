@@ -410,7 +410,7 @@ const catalogo = [
       ], 
       garantia: true },
 
-    { nombre: "SPACEMAN - 50 MIL PUFF", categoria: "Vapers", precio: 70000,
+    { nombre: "SPACEMAN - 50 MIL PUFF", categoria: "Vapers", precio: 60000,
       imagenes: ["vaposimg/spaceman1.jpg"], descripcion: `• Duración: Hasta 50.000 puffs | 5% nicotina
 • Funciones: Pantalla HD animada + control de potencia (Soft, Norm, Boost) y flujo de aire ajustable
 • Resistencia: Doble malla (Dual Mesh) de alta precisión que mantiene el sabor intacto
@@ -442,7 +442,7 @@ const catalogo = [
       llego: "2026-11-08",
       sabores: [], garantia: true },
 
-    { nombre: "LADY GALAX - 60 MIL PUFF", categoria: "Vapers", precio: 70000,
+    { nombre: "LADY GALAX - 60 MIL PUFF", categoria: "Vapers", precio: 60000,
       imagenes: ["vaposimg/galax1.jpg"], descripcion: `• Duración: Hasta 60.000 puffs | 5% nicotina
 • Funciones: Pantalla digital indicadora de niveles, modos de potencia y diseño llamativo
 • Resistencia: Doble malla (Dual Mesh) para un golpe firme y sabor frutal concentrado
