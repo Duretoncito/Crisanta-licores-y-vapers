@@ -556,7 +556,6 @@ const catalogo = [
 • Batería: 900 mAh de larga duración (incluye cargador USB)
 • Diseño: Acabado metálico clásico tipo pen (madera o dorado)`,
       sabores: [],
-     etiqueta: "Agotado",
      garantia: true },
 
       { nombre: "BATERIA BACKWOODS", categoria: "Baterías", precio: 40000,
